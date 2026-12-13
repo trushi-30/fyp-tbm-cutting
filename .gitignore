@@ -1,0 +1,26 @@
+# whitelist: ignore everything, then allow project files only
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/analysis/
+!/sim/
+!/tools/
+!/params/
+!/data/
+!/docs/
+/docs/*
+!/docs/skeletons/
+!/docs/fig_*.png
+!/docs/fig_*.drawio
+/docs/fig_pipeline_old.png
+!/docs/IPR_final.md
+!/docs/IPR_final.pdf
+!/docs/notes/
+/docs/notes/*.pdf
+__pycache__/
+*.pyc
+.pytest_cache/
+results/
+runs/
+.venv/

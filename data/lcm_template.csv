@@ -1,0 +1,9 @@
+# Published full-scale linear cutting test data. Type the numbers in from the papers yourself.
+# One row per tested (penetration, spacing). se = specific energy in the paper's own units
+# (it is normalised before use, so units do not matter, but keep them the same in every row).
+# chip = 1 if the paper reports chips forming between the cuts at that spacing, 0 if a ridge was left.
+# source = paper, table or figure number, and page, so every number can be traced.
+# The rows below are EXAMPLES OF THE FORMAT ONLY. Delete them and enter the real values.
+p_mm,s_mm,se,chip,source
+6,45,0,1,"EXAMPLE ONLY - Jeong, Jeon and Cho (2013), Table X, p. Y"
+6,60,0,1,"EXAMPLE ONLY"

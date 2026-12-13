@@ -1,0 +1,9 @@
+{
+  "key": "cal_E1",
+  "packing_file": "params/pack_r1.2mm_seed1.spheres",
+  "r_mean": 0.0012, "r_fuzz": 0.3, "seed": 1,
+  "young": 30e9, "poisson": 0.3, "friction_deg": 30, "res_friction_deg": 20, "density": 2650,
+  "tensile": 9e6, "cohesion": 60e6, "interaction_range": 1.3,
+  "damping": 0.4, "platen_speed": 0.05, "max_steps": 400000,
+  "ucs_W": 0.05, "ucs_H": 0.10, "bts_D": 0.05
+}

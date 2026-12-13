@@ -1,0 +1,6 @@
+{
+  "W": 0.30, "H": 0.12,
+  "r_mean": 0.0012, "r_fuzz": 0.3, "seed": 1,
+  "compact_speed": 0.5, "target_pressure": 1e6, "max_steps": 800000,
+  "out": "params/pack_block_r1.2mm_seed1.spheres"
+}
